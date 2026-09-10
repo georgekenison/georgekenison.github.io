@@ -34,7 +34,7 @@ title = "George Kenison"
   #   { flickr = "https://www.flickr.com/photos/username/" },
   #   { foursquare = "https://foursquare.com/username" },
   #   { gitlab = "https://gitlab.com/username" },
- #  { orcid = "https://orcid.org/0000-0002-7661-7061" },
+      { orcid = "https://orcid.org/0000-0002-7661-7061" },
   	{ google-scholar = "https://scholar.google.com/citations?user=pkhgzFAAAAAJ&hl=en" },
   #   { hashnode = "https://username.hashnode.dev" },
   #   { instagram = "https://instagram.com/username" },

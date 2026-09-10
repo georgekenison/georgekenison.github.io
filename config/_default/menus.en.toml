@@ -28,7 +28,7 @@
 #  weight = 10
 
 [[main]]
-  name = "Research Papers"
+  name = "Research"
   pageRef = "publications"
   weight = 60
 

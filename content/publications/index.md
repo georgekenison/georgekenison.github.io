@@ -1,9 +1,13 @@
 ---
-title: "Publications and Preprints"
+title: "Research Summary"
 layout: simple
-description: "Research papers, publications, and preprints"
-summary: "Research papers, publications, and preprints"
+description: "Research Summary. Research papers, publications, and preprints."
+summary: "Research Summary. Research papers, publications, and preprints."
 ---
+
+## Brief Overview
+
+George's research addresses open problems concerning loop programs, (semi)groups, iterative maps, and recurrence sequences. His work designs and analyses algorithms to better understand the limits of computation: sharpening the known boundaries between decidability and undecidability. He is particularly interested in connections with dynamical systems, abstract algebra, and formal languages. Much of this work is motivated by the mathematics underpinning different models of computation as well as applications in program analysis and verification. Recent projects include work on decision procedures concerning the orbits of linear dynamical systems and loop programs; generating and verifying polynomial invariants for infinite-state systems; and synthesising loop programs from algebraic specifications.
 
 
 ## Peer-reviewed papers in conference proceedings
