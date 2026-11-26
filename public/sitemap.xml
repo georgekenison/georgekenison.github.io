@@ -4,66 +4,78 @@
 
   <url>
     <loc>//localhost:1313/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>//localhost:1313/tags/continued-fractions/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/tags/decidability/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/tags/decision-problems/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/tags/holonomic-sequences/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>//localhost:1313/tags/minimality-problem/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <loc>//localhost:1313/talks/202611cap/</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/tags/p-finite-sequences/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>//localhost:1313/tags/positivity-problem/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>//localhost:1313/talks/2026warsawsamsa/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/talks/</loc>
-    <lastmod>2026-06-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>//localhost:1313/tags/</loc>
+    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>//localhost:1313/tags/continued-fractions/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>//localhost:1313/tags/minimality-problem/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>//localhost:1313/talks/202610maynoothmathsstats/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>//localhost:1313/tags/positivity-problem/</loc>
+    <lastmod>2026-10-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>//localhost:1313/talks/2026warsawsamsa/</loc>
     <lastmod>2026-06-18T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

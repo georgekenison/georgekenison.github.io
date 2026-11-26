@@ -7,7 +7,27 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 George Kenison</copyright>
-    <lastBuildDate>Thu, 18 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/decidability/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/decidability/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>On the Membership Problem for Hypergeometric Sequences</title>
+      <link>//localhost:1313/talks/202611cap/</link>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/talks/202611cap/</guid>
+      <description>Contributed talk at the 13th edition of &lt;strong&gt;Combinatorics and Arithmetic for Physics&lt;/strong&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>On the Positivity Problem for Second-Order Holonomic Sequences</title>
+      <link>//localhost:1313/talks/202610maynoothmathsstats/</link>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/talks/202610maynoothmathsstats/</guid>
+      <description>Colloquium Talk for Maynooth&amp;rsquo;s Department of Mathematics &amp;amp; Statistics</description>
+      
+    </item>
     
     <item>
       <title>Positivity problems and equality tests</title>
