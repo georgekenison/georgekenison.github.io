@@ -20,7 +20,7 @@ tags:
 
 ---
 
-[Slides](/talks/202611CAP/2026CAP-GKenison.pdf) from my talk at [Combinatorics and Arithmetic for Physics](https://indico.math.cnrs.fr/event/17588/) at IHES.
+[Slides](/talks/202611cap/2026CAP-GKenison.pdf) from my talk at [Combinatorics and Arithmetic for Physics](https://indico.math.cnrs.fr/event/17588/) at IHES.
 
 #### Abstract:
 Membership is a decision problem in computer science that asks whether a selected target is an element of (or is hit by) a given recursively-defined sequence.
