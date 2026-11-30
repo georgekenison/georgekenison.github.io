@@ -5,12 +5,12 @@ description: "Research Summary. Research papers, publications, and preprints."
 summary: "Research Summary. Research papers, publications, and preprints."
 ---
 
-## Brief Overview
+## Research Summary
 
 George's research addresses open problems concerning loop programs, (semi)groups, iterative maps, and recurrence sequences. His work designs and analyses algorithms to better understand the limits of computation: sharpening the known boundaries between decidability and undecidability. He is particularly interested in connections with dynamical systems, abstract algebra, and formal languages. Much of this work is motivated by the mathematics underpinning different models of computation as well as applications in program analysis and verification. Recent projects include work on decision procedures concerning the orbits of linear dynamical systems and loop programs; generating and verifying polynomial invariants for infinite-state systems; and synthesising loop programs from algebraic specifications.
 
 
-## Peer-reviewed papers in conference proceedings
+## Peer-Reviewed Conference Papers
 
  - **On Word Representations and Embeddings in Complex Matrices.** {{< lbadge text="DOI" url="https://doi.org/10.1007/978-3-032-28404-4_24" >}}   (with Paul C. Bell, Reino Niskanen, Igor Potapov, and Pavel Semukhin). In: *Proceedings of the International Conference on Developments in Language Theory,* DLT 2026.
  
@@ -37,7 +37,7 @@ George's research addresses open problems concerning loop programs, (semi)groups
   
   
   
-## Peer-reviewed articles in journals
+## Peer-Reviewed Journal Articles
 
  - **Determination Problems for Orbit Closures and Matrix Groups.** {{< lbadge text="DOI" url="https://doi.org/10.1145/3776698" >}}
 (with Rida Ait El Manssour, Mahsa Shirmohammadi, Anton Varonka, and James Worrell). In: *Proc. ACM Program. Lang.,* 10 POPL, pp. 1615--1640.
