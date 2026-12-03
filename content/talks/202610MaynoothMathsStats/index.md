@@ -21,7 +21,7 @@ tags:
 
 ---
 
-[Slides](/talks/202610maynoothmathstats/2026OctMaynooth-GK.pdf) from my colloquium talk.
+[Slides](/talks/202610maynoothmathsstats/2026MaynoothGK.pdf) from my colloquium talk.
 
 #### Abstract:
 A sequence is holonomic if it satisfies a linear recurrence relation with polynomial coefficients.  Such sequences arise in many scientific fields: from high-performance algorithms for computing π and e, to Apéry's proof of the irrationality of ζ(3). This talk focuses on the Positivity Problem: given a recurrence sequence, can an algorithm determine whether all its terms are non-negative? We will explore connections between Positivity and problems in program verification and formal language theory. For second-order holonomic sequences, we will link Positivity, solving systems of linear inequalities, and the convergence of polynomial continued fractions.
