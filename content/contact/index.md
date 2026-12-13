@@ -15,7 +15,3 @@ Maynooth <br>
 Co. Kildare <br>
 W23 A3HY <br>
 Ireland
-
-#### Email Address
-
-<a href="mailto:george.kenison@mu.ie">george.kenison@mu.ie</a>
