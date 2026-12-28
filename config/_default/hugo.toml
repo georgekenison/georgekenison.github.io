@@ -3,7 +3,7 @@
 # https://nunocoracao.github.io/blowfish/docs/getting-started/
 
 theme = "blowfish"
-# baseURL = https://georgekenison.github.io/
+baseURL = "https://georgekenison.github.io/"
 defaultContentLanguage = "en"
 
 enableEmoji = true

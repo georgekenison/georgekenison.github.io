@@ -75,3 +75,8 @@ Disallow: /
 
 User-agent: gemini-deep-research
 Disallow: /
+
+
+
+
+Sitemap: {{ "sitemap.xml" | absURL }}
