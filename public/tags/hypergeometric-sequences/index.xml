@@ -2,20 +2,20 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Hypergeometric Sequences on George Kenison</title>
-    <link>//localhost:1313/tags/hypergeometric-sequences/</link>
+    <link>/tags/hypergeometric-sequences/</link>
     <description>Recent content in Hypergeometric Sequences on George Kenison</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 George Kenison</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/tags/hypergeometric-sequences/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="/tags/hypergeometric-sequences/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>On the Membership Problem for Hypergeometric Sequences</title>
-      <link>//localhost:1313/talks/202611cap/</link>
+      <link>/talks/202611cap/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>//localhost:1313/talks/202611cap/</guid>
-      <description>Contributed talk at the 13th edition of Combinatorics and Arithmetic for Physics</description>
+      <guid>/talks/202611cap/</guid>
+      <description>Slides from my talk at the 13th edition of Combinatorics and Arithmetic for Physics held at IHES.</description>
       
     </item>
     
