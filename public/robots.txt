@@ -79,4 +79,4 @@ Disallow: /
 
 
 
-Sitemap: https://georgekenison.github.io/sitemap.xml
+Sitemap: http://localhost:1313/sitemap.xml

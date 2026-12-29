@@ -2,6 +2,9 @@
 description: "About Me"
 ---
 
+
+{{< katex >}}
+
 I am an Assistant Professor in the Department of Computer Science at Maynooth University. My academic interests include: computability theory, dynamical systems, and program analysis and verification.
 
 
@@ -20,3 +23,5 @@ I am an Assistant Professor in the Department of Computer Science at Maynooth Un
 {{< alert icon="graduation-cap" cardColor="#3946e6" iconColor="#f1faee" textColor="#f1faee" >}}
 Enquiries from prospective PhD applicants are always welcome.
 {{< /alert >}}
+
+

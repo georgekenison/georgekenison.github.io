@@ -1,5 +1,6 @@
-languageCode = "en"
-languageName = "English"
+[en]
+locale = "en"
+label = "English"
 weight = 1
 
 title = "George Kenison"

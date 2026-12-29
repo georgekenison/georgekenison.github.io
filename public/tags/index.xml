@@ -1,250 +1,250 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on George Kenison</title>
-    <link>https://georgekenison.github.io/tags/</link>
-    <description>Recent content in Tags on George Kenison</description>
+    <title>Tags on </title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on </description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 George Kenison</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://georgekenison.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Decidability</title>
-      <link>https://georgekenison.github.io/tags/decidability/</link>
+      <link>http://localhost:1313/tags/decidability/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/decidability/</guid>
+      <guid>http://localhost:1313/tags/decidability/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Decision Problems</title>
-      <link>https://georgekenison.github.io/tags/decision-problems/</link>
+      <link>http://localhost:1313/tags/decision-problems/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/decision-problems/</guid>
+      <guid>http://localhost:1313/tags/decision-problems/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Holonomic Sequences</title>
-      <link>https://georgekenison.github.io/tags/holonomic-sequences/</link>
+      <link>http://localhost:1313/tags/holonomic-sequences/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/holonomic-sequences/</guid>
+      <guid>http://localhost:1313/tags/holonomic-sequences/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Hypergeometric Sequences</title>
-      <link>https://georgekenison.github.io/tags/hypergeometric-sequences/</link>
+      <link>http://localhost:1313/tags/hypergeometric-sequences/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/hypergeometric-sequences/</guid>
+      <guid>http://localhost:1313/tags/hypergeometric-sequences/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Membership Problem</title>
-      <link>https://georgekenison.github.io/tags/membership-problem/</link>
+      <link>http://localhost:1313/tags/membership-problem/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/membership-problem/</guid>
+      <guid>http://localhost:1313/tags/membership-problem/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>P-Finite Sequences</title>
-      <link>https://georgekenison.github.io/tags/p-finite-sequences/</link>
+      <link>http://localhost:1313/tags/p-finite-sequences/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/p-finite-sequences/</guid>
+      <guid>http://localhost:1313/tags/p-finite-sequences/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Continued Fractions</title>
-      <link>https://georgekenison.github.io/tags/continued-fractions/</link>
+      <link>http://localhost:1313/tags/continued-fractions/</link>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/continued-fractions/</guid>
+      <guid>http://localhost:1313/tags/continued-fractions/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Minimality Problem</title>
-      <link>https://georgekenison.github.io/tags/minimality-problem/</link>
+      <link>http://localhost:1313/tags/minimality-problem/</link>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/minimality-problem/</guid>
+      <guid>http://localhost:1313/tags/minimality-problem/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Positivity Problem</title>
-      <link>https://georgekenison.github.io/tags/positivity-problem/</link>
+      <link>http://localhost:1313/tags/positivity-problem/</link>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/positivity-problem/</guid>
+      <guid>http://localhost:1313/tags/positivity-problem/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Determination Problems</title>
-      <link>https://georgekenison.github.io/tags/determination-problems/</link>
+      <link>http://localhost:1313/tags/determination-problems/</link>
       <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/determination-problems/</guid>
+      <guid>http://localhost:1313/tags/determination-problems/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Linear Loops</title>
-      <link>https://georgekenison.github.io/tags/linear-loops/</link>
+      <link>http://localhost:1313/tags/linear-loops/</link>
       <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/linear-loops/</guid>
+      <guid>http://localhost:1313/tags/linear-loops/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Orbit Closures</title>
-      <link>https://georgekenison.github.io/tags/orbit-closures/</link>
+      <link>http://localhost:1313/tags/orbit-closures/</link>
       <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/orbit-closures/</guid>
+      <guid>http://localhost:1313/tags/orbit-closures/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Algebraic Methods</title>
-      <link>https://georgekenison.github.io/tags/algebraic-methods/</link>
+      <link>http://localhost:1313/tags/algebraic-methods/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/algebraic-methods/</guid>
+      <guid>http://localhost:1313/tags/algebraic-methods/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Invariant Generation</title>
-      <link>https://georgekenison.github.io/tags/invariant-generation/</link>
+      <link>http://localhost:1313/tags/invariant-generation/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/invariant-generation/</guid>
+      <guid>http://localhost:1313/tags/invariant-generation/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Invariant Verification</title>
-      <link>https://georgekenison.github.io/tags/invariant-verification/</link>
+      <link>http://localhost:1313/tags/invariant-verification/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/invariant-verification/</guid>
+      <guid>http://localhost:1313/tags/invariant-verification/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Loop Invariants</title>
-      <link>https://georgekenison.github.io/tags/loop-invariants/</link>
+      <link>http://localhost:1313/tags/loop-invariants/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/loop-invariants/</guid>
+      <guid>http://localhost:1313/tags/loop-invariants/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Loops</title>
-      <link>https://georgekenison.github.io/tags/loops/</link>
+      <link>http://localhost:1313/tags/loops/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/loops/</guid>
+      <guid>http://localhost:1313/tags/loops/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Workshop</title>
-      <link>https://georgekenison.github.io/tags/workshop/</link>
+      <link>http://localhost:1313/tags/workshop/</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/workshop/</guid>
+      <guid>http://localhost:1313/tags/workshop/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Automata</title>
-      <link>https://georgekenison.github.io/tags/automata/</link>
+      <link>http://localhost:1313/tags/automata/</link>
       <pubDate>Sun, 16 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/automata/</guid>
+      <guid>http://localhost:1313/tags/automata/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Games</title>
-      <link>https://georgekenison.github.io/tags/games/</link>
+      <link>http://localhost:1313/tags/games/</link>
       <pubDate>Sun, 16 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/games/</guid>
+      <guid>http://localhost:1313/tags/games/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Logic</title>
-      <link>https://georgekenison.github.io/tags/logic/</link>
+      <link>http://localhost:1313/tags/logic/</link>
       <pubDate>Sun, 16 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/logic/</guid>
+      <guid>http://localhost:1313/tags/logic/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Research</title>
-      <link>https://georgekenison.github.io/tags/research/</link>
+      <link>http://localhost:1313/tags/research/</link>
       <pubDate>Sun, 16 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/research/</guid>
+      <guid>http://localhost:1313/tags/research/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Reachability</title>
-      <link>https://georgekenison.github.io/tags/reachability/</link>
+      <link>http://localhost:1313/tags/reachability/</link>
       <pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/reachability/</guid>
+      <guid>http://localhost:1313/tags/reachability/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Recurrences</title>
-      <link>https://georgekenison.github.io/tags/recurrences/</link>
+      <link>http://localhost:1313/tags/recurrences/</link>
       <pubDate>Mon, 10 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://georgekenison.github.io/tags/recurrences/</guid>
+      <guid>http://localhost:1313/tags/recurrences/</guid>
       <description></description>
       
     </item>
