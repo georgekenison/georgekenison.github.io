@@ -8,6 +8,8 @@ description: "About Me"
 I am an Assistant Professor in the Department of Computer Science at Maynooth University. My academic interests include: computability theory, dynamical systems, and program analysis and verification.
 
 
+
+<!--
 {{< lbadge text="Research" url="https://georgekenison.github.io/publications" >}}
 
 {{< lbadge text="Slides & Notes" url="https://georgekenison.github.io/talks" >}}
@@ -16,7 +18,7 @@ I am an Assistant Professor in the Department of Computer Science at Maynooth Un
 
 {{< lbadge text="Contact" url="https://georgekenison.github.io/contact" >}}
 
-
+-->
 &nbsp;
 
 
